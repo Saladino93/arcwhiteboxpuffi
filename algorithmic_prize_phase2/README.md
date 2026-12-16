@@ -1,0 +1,51 @@
+# Phase 2, Algorithmic Contribution Prize: submission #337631
+
+**The ARC White Box Challenge, Phase 2 writeup.**
+
+Phase 2 setting: bias-free ReLU networks of width 1024 and depth 16, Gaussian input, budget 2^41 FLOPs per network.
+Score = final-layer MSE x max(0.1, FLOPs / 2^41); lower is better.
+
+| submission | public adjusted score | final-layer MSE | FLOP budget used | role |
+|---|---:|---:|---:|---|
+| [**#337631**](https://www.aicrowd.com/challenges/arc-white-box-estimation-challenge-2026/submissions/337631) | 1.8608e-9 | 1.2106e-8 | 15.4 % | **main submission of the write-up** |
+| [#337479](https://www.aicrowd.com/challenges/arc-white-box-estimation-challenge-2026/submissions/337479) | 1.8841e-9 | 1.1742e-8 | 16.0 % | its base, also described in the write-up |
+
+Both completed 100/100 public networks with no failures.
+
+## Contents
+
+| path | what it is |
+|---|---|
+| [`writeup_phase2_team_puffi.pdf`](writeup_phase2_team_puffi.pdf) | the write-up |
+| [`code/submissions/337631/`](code/submissions/337631/) | **the main submission**, exactly as uploaded |
+| [`code/submissions/337479/`](code/submissions/337479/) | the base submission, exactly as uploaded |
+| [`code/submissions/`](code/submissions/) | also holds #337563 and #337577, the two other graded uploads of the same family |
+| [`code/distilled_submission/`](code/distilled_submission/) | the same estimator rewritten as one readable numpy program (about 800 lines), with a tutorial notebook |
+| [`code/ablation/`](code/ablation/) | switch-off ledger of #337631 on 30 fresh networks |
+| [`requirements.txt`](requirements.txt) | the grader packages the submissions ran on |
+
+Each submission folder holds `submitted.tar.gz`, the archive exactly as uploaded, and its unpacked members:
+`estimator.py` (the moment engine, class `Estimator`), `bank.py` (third-cumulant source bank), `pk4.py` (tree-level
+fourth cumulants), `fmm.py` (fast matrix multiplication), `LICENSE` and `manifest.json`. `SHA256.txt` lists the hashes.
+`code/` mirrors [github.com/Saladino93/arcwhitebox_phase_2_puffi](https://github.com/Saladino93/arcwhitebox_phase_2_puffi);
+its [`code/README.md`](code/README.md) has the full description.
+
+## Method in brief
+
+A modified K = 3 cumulant propagation with no sampling and no fitting to Monte Carlo or any other targets. It uses the
+positive homogeneity of ReLU twice: the input is decomposed in a spherical frame, so radial fluctuations need no
+correction, and cumulants are propagated in a unit-variance coordinate system. Third and fourth cumulants are kept in
+compressed form, and several engineering steps lower the FLOP count.
+
+## Run
+
+```bash
+pip install -r requirements.txt
+whest validate-package code/submissions/337631/submitted.tar.gz
+whest run --estimator code/submissions/337631/estimator.py --n-mlps 1 --no-residual-wall-time-limit
+```
+
+The last flag switches off the 0.4 s cap on time spent outside metered operations. That cap was met on the official
+grader (0.375 s at most); a local in-process run on other hardware can exceed it, and the network is then counted as failed.
+
+License: MIT, see [`../LICENSE`](../LICENSE) and [`code/LICENSE`](code/LICENSE).

@@ -1,0 +1,4 @@
+# Grader stack of Phase 2 (Python 3.10+). The graded submissions import nothing else.
+# The distilled estimator in code/distilled_submission needs only numpy.
+whestbench==0.16.1
+flopscope==0.12.3

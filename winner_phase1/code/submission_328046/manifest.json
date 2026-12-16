@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0",
+  "api_version": "2.0",
+  "entrypoint": {
+    "module": "estimator",
+    "class": "Estimator"
+  },
+  "python": {
+    "min_version": "3.11"
+  },
+  "files": [
+    {
+      "name": "estimator.py",
+      "sha256": "120c890403c382fe393e876ef6709e564968fec01131fbf0c83411aea4807b34"
+    },
+    {
+      "name": "exp1937_components.py",
+      "sha256": "dc4ca1d127198966dc12bd0797331821611a14cf37b26bede0e98408aeb04976"
+    },
+    {
+      "name": "exp1937_numerics.py",
+      "sha256": "d353838f2e6b543cac5dbb2f95e90ff8b8ca9cfc1c338008a310960a68516577"
+    },
+    {
+      "name": "hk_kernel.py",
+      "sha256": "8ccd3bb335bd462bf256e5868585bd1082edf22cc3c86f42df3ecdd946c67802"
+    }
+  ],
+  "created_at_utc": "2026-08-10T23:31:41Z",
+  "packager_version": "0.1.0",
+  "whestbench_version": "0.14.0",
+  "flopscope_version": "0.10.0",
+  "python_version": "3.11.12",
+  "numpy_version": "2.4.6"
+}

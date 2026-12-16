@@ -1,0 +1,3 @@
+# Grader stack of Phase 1 (Python 3.10 or 3.11). The estimators import nothing else.
+whestbench==0.14.0
+flopscope==0.10.0

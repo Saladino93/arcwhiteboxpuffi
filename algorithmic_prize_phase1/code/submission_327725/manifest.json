@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0",
+  "api_version": "2.0",
+  "entrypoint": {
+    "module": "estimator",
+    "class": "Estimator"
+  },
+  "python": {
+    "min_version": "3.11"
+  },
+  "files": [
+    {
+      "name": "estimator.py",
+      "sha256": "f87bf773d76244a1e480223a7da2d3b3f3af9d3f72426c47b01bbce1746f3148"
+    }
+  ],
+  "created_at_utc": "2026-08-10T18:27:13.185560+00:00",
+  "packager_version": "0.1.0",
+  "whestbench_version": "0.14.0",
+  "flopscope_version": "0.10.0",
+  "python_version": "3.11.12",
+  "numpy_version": "2.4.6"
+}
