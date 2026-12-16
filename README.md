@@ -26,7 +26,7 @@ error of the final-layer estimate, multiplied by a factor that grows with the co
 
 Each folder holds the write-up (PDF), the exact code of the submission as uploaded, and a short `README.md`.
 
-Team: Cipo and lawrence_dam (Phase 1), joined by andrew_epstein (Phase 2).
+Team: Cipo, andrew_epstein and lawrence_dam.
 GitHub: [Saladino93](https://github.com/Saladino93), [Eppie](https://github.com/Eppie), [lhd23](https://github.com/lhd23).
 
 ## License
