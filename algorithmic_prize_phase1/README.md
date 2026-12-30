@@ -39,4 +39,7 @@ whest validate-package code/submission_327725/submitted.tar.gz
 whest run --estimator code/submission_327725/estimator.py --n-mlps 2
 ```
 
-License: MIT, see [`../LICENSE`](../LICENSE).
+## License
+
+Code: MIT. Write-up: MIT. See [`../LICENSE`](../LICENSE). Credits for the prior work the method follows are in
+[`../THIRD_PARTY_NOTICES.md`](../THIRD_PARTY_NOTICES.md).

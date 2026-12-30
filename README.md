@@ -31,4 +31,18 @@ GitHub: [Saladino93](https://github.com/Saladino93), [Eppie](https://github.com/
 
 ## License
 
-Code: MIT, see [`LICENSE`](LICENSE). Write-ups: copyright of their authors.
+Everything in this repository is released under the MIT License, see [`LICENSE`](LICENSE).
+
+| item | licence |
+|---|---|
+| Code: the three prize submissions as uploaded, the other submissions, and all supporting code | MIT |
+| Write-ups: the three PDFs | MIT |
+
+The `LICENSE` file inside each Phase 2 submission folder is a member of the uploaded archive. It is kept byte-identical
+to the upload and carries the same MIT text.
+
+## Third-party material
+
+Two pieces come from other authors: ARC's MIT-licensed cumulant propagation code, which two supporting Phase 2 files
+follow, and a fast matrix multiplication scheme from the BSD-licensed `fast-matmul` repository, used in the Phase 1
+kernel. [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md) gives the sources, the licence texts and the papers.

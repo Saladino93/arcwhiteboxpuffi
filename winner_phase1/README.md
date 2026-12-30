@@ -37,4 +37,7 @@ whest validate-package code/submission_327950/submitted.tar.gz
 whest run --estimator code/submission_327950/estimator.py --n-mlps 2
 ```
 
-License: MIT, see [`../LICENSE`](../LICENSE).
+## License
+
+Code: MIT. Write-up: MIT. See [`../LICENSE`](../LICENSE). `hk_kernel.py` uses a published matrix multiplication scheme;
+its source and licence are in [`../THIRD_PARTY_NOTICES.md`](../THIRD_PARTY_NOTICES.md).

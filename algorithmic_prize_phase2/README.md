@@ -48,4 +48,13 @@ whest run --estimator code/submissions/337631/estimator.py --n-mlps 1 --no-resid
 The last flag switches off the 0.4 s cap on time spent outside metered operations. That cap was met on the official
 grader (0.375 s at most); a local in-process run on other hardware can exceed it, and the network is then counted as failed.
 
-License: MIT, see [`../LICENSE`](../LICENSE) and [`code/LICENSE`](code/LICENSE).
+This command is a smoke test: it checks that the estimator runs and shows its FLOP use (about 15 % of the budget). The
+MSE it prints is not comparable with the table above. Without a dataset, `whest run` estimates the ground truth from
+200,000 samples, and the error of that estimate (about 4e-7) is some 30 times larger than the estimator's own error
+(1.2e-8). The scores in the table come from the official grader, whose reference targets use far more samples.
+
+## License
+
+Code: MIT. Write-up: MIT. See [`../LICENSE`](../LICENSE) and [`code/LICENSE`](code/LICENSE). Two supporting files
+follow ARC's MIT-licensed cumulant propagation code; the notice is in
+[`../THIRD_PARTY_NOTICES.md`](../THIRD_PARTY_NOTICES.md).
