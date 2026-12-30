@@ -37,7 +37,22 @@ whest validate-package code/submission_327950/submitted.tar.gz
 whest run --estimator code/submission_327950/estimator.py --n-mlps 2
 ```
 
+## Credits
+
+Both submissions in this folder share the same `hk_kernel.py` and `exp1937_components.py`.
+
+- **Fast matrix multiplication (`hk_kernel.py`).** The kernel multiplies 3 x 2 by 2 x 3 blocks with 15 products. That
+  scheme is the file `codegen/algorithms/hk323-15-94` of [arbenson/fast-matmul](https://github.com/arbenson/fast-matmul)
+  by Austin R. Benson and Grey Ballard (BSD-2-Clause, Copyright (c) 2014, Sandia Corporation). The scheme itself is due
+  to Hopcroft and Kerr (1971). The kernel combines it with Strassen's algorithm (1969) in Winograd's variant.
+- **Structured directions (`exp1937_components.py`).** The frames are generated in code from published constructions:
+  Kerdock codes (Kerdock 1972; Calderbank, Cameron, Kantor and Seidel 1997), a Gold power function (Gold 1968) and a
+  scrambled bit-reversal (Sobol-type) sequence. No table is copied.
+- **Numerical constants (`exp1937_components.py`).** The inverse normal CDF is P. J. Acklam's rational approximation,
+  and the 32-bit integer mixer uses the constants of C. Wellons's `lowbias32` hash.
+
+The `fast-matmul` licence text and the full references are in [`../THIRD_PARTY_NOTICES.md`](../THIRD_PARTY_NOTICES.md).
+
 ## License
 
-Code: MIT. Write-up: MIT. See [`../LICENSE`](../LICENSE). `hk_kernel.py` uses a published matrix multiplication scheme;
-its source and licence are in [`../THIRD_PARTY_NOTICES.md`](../THIRD_PARTY_NOTICES.md).
+Code: MIT. Write-up: MIT. See [`../LICENSE`](../LICENSE).

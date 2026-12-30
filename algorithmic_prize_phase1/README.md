@@ -39,7 +39,19 @@ whest validate-package code/submission_327725/submitted.tar.gz
 whest run --estimator code/submission_327725/estimator.py --n-mlps 2
 ```
 
+## Credits
+
+- **Cumulant propagation.** The method extends ARC's K = 3 cumulant propagation (Wu et al. 2026, cited in the
+  write-up). ARC's code is at
+  [alignment-research-center/mlp_cumulant_propagation](https://github.com/alignment-research-center/mlp_cumulant_propagation)
+  (MIT, Copyright (c) 2026 Alignment Research Center).
+- **Fast matrix multiplication.** `estimator.py` uses Strassen's algorithm (1969) in Winograd's variant, written out
+  directly. It uses no coefficient table from another source.
+- **Separate-universe picture.** The closure idea comes from the separate-universe approach and super-sample covariance
+  in cosmology; the write-up gives the references.
+
+The licence texts and the full references are in [`../THIRD_PARTY_NOTICES.md`](../THIRD_PARTY_NOTICES.md).
+
 ## License
 
-Code: MIT. Write-up: MIT. See [`../LICENSE`](../LICENSE). Credits for the prior work the method follows are in
-[`../THIRD_PARTY_NOTICES.md`](../THIRD_PARTY_NOTICES.md).
+Code: MIT. Write-up: MIT. See [`../LICENSE`](../LICENSE).

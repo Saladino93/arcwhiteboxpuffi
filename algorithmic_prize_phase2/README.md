@@ -53,8 +53,21 @@ MSE it prints is not comparable with the table above. Without a dataset, `whest 
 200,000 samples, and the error of that estimate (about 4e-7) is some 30 times larger than the estimator's own error
 (1.2e-8). The scores in the table come from the official grader, whose reference targets use far more samples.
 
+## Credits
+
+- **Cumulant propagation.** The submissions modify ARC's K = 3 cumulant propagation algorithm (Wu et al. 2026, cited in
+  the write-up). ARC's code is at
+  [alignment-research-center/mlp_cumulant_propagation](https://github.com/alignment-research-center/mlp_cumulant_propagation)
+  (MIT, Copyright (c) 2026 Alignment Research Center). Two supporting files follow it:
+  `code/distilled_submission/docs/k3_dense_oracle_width64.py`, whose header says its equations specialize ARC's
+  `factor_k3.py` and `kprop_harmonic.py` at commit `93d091a4`, and `code/distilled_submission/k3_reference.py`, a
+  numpy reference for the same algorithm.
+- **Fast matrix multiplication (`fmm.py`).** Strassen's algorithm (1969). The code comments record that the combine
+  schedule was found by our own search, and compare it with the optimum of Karstadt and Schwartz (2017). It uses no
+  coefficient table from another source.
+
+The licence texts and the full references are in [`../THIRD_PARTY_NOTICES.md`](../THIRD_PARTY_NOTICES.md).
+
 ## License
 
-Code: MIT. Write-up: MIT. See [`../LICENSE`](../LICENSE) and [`code/LICENSE`](code/LICENSE). Two supporting files
-follow ARC's MIT-licensed cumulant propagation code; the notice is in
-[`../THIRD_PARTY_NOTICES.md`](../THIRD_PARTY_NOTICES.md).
+Code: MIT. Write-up: MIT. See [`../LICENSE`](../LICENSE) and [`code/LICENSE`](code/LICENSE).
