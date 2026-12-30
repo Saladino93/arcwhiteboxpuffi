@@ -29,6 +29,23 @@ Each folder holds the write-up (PDF), the exact code of the submission as upload
 Team: Cipo, andrew_epstein and lawrence_dam.
 GitHub: [Saladino93](https://github.com/Saladino93), [Eppie](https://github.com/Eppie), [lhd23](https://github.com/lhd23).
 
+## Hashes of the submitted archives
+
+Each `submitted.tar.gz` is the archive exactly as uploaded to AIcrowd. The first three rows are the prize submissions.
+
+| submission | role | SHA-256 of `submitted.tar.gz` |
+|---|---|---|
+| [#327950](winner_phase1/code/submission_327950/) | Phase 1, first place | `010841e15e007ac0c8ef964250744be63ced6926b64892a6e4435bf0448118db` |
+| [#327725](algorithmic_prize_phase1/code/submission_327725/) | Phase 1, Algorithmic Contribution Prize | `c5ff68a3d768050368dfd885ce637c05690acb309e8e9fd25aefa1b305435307` |
+| [#337631](algorithmic_prize_phase2/code/submissions/337631/) | Phase 2, Algorithmic Contribution Prize | `9afc64478602acd060ab058a68dea6942db587e5fe31bee2e3c112a4275fbc85` |
+| [#328046](winner_phase1/code/submission_328046/) | Phase 1, second submission in the first-place write-up | `6c2f43027eaa4988a542355ca2d4503b4401411c1e22e62e4dcfbfa9bc2e6173` |
+| [#337577](algorithmic_prize_phase2/code/submissions/337577/) | Phase 2, second nominated submission | `9a01aa8d03f3382ff0cc0e351af7b3054e68af772922c2b39eec0522bfb92aad` |
+| [#337479](algorithmic_prize_phase2/code/submissions/337479/) | Phase 2, base submission in the write-up | `a7d47a1e0314211e6d315907b665008e7be432f8aa5c57d8130d34cce8dbaba1` |
+| [#337563](algorithmic_prize_phase2/code/submissions/337563/) | Phase 2, other graded upload | `7bf83c55643c39497c4bfdd075ea55ff8ce479418a5a838fb0627ed80cca6818` |
+
+To check one: `shasum -a 256 <folder>/submitted.tar.gz`. The `SHA256.txt` in each folder lists the hash of every file
+inside the archive.
+
 ## License
 
 Everything in this repository is released under the MIT License, see [`LICENSE`](LICENSE).
