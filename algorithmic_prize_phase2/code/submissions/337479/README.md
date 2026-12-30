@@ -8,7 +8,7 @@ public FLOP budget use. All 100 networks completed with zero failures. At upload
   `e6_history_lite_final_combine`, which is not archived as an example here.
 - **6.24 % lower** than [submission 336552](https://www.aicrowd.com/challenges/arc-white-box-estimation-challenge-2026/submissions/336552) (336552, 2.0093582727e-9).
 
-The leaderboard leader when grading finished, submission 337381 (1.3453767043e-9), remains 40 % lower.
+The leaderboard leader when grading finished, submission 337381 (1.3453767043e-9), remains 28.6 % lower.
 
 The statistical source is candidate F0 from the separate submission 337479 campaign on branch `claude/gifted-einstein-44qo48`
 (`research/submission 337479/candidate_F0`, commit `00e5e306`), which was never submitted. That branch is not merged into main. This

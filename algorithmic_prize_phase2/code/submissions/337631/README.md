@@ -20,7 +20,7 @@ were expected to add. All prediction arithmetic uses public FlopScope operations
 ## Official result
 
 The official response fetched on 2026-10-21 at 22:37 UTC reports `GRADED` with all observable audit checks passing.
-Five smoke-test workers passed with zero failures. FlopScope client/server were both 0.12.3; the grader used
+Six smoke-test workers passed with zero failures. FlopScope client/server were both 0.12.3; the grader used
 whestbench 0.16.1 on CPython 3.10.21.
 
 | Measurement | Official result |
@@ -31,7 +31,7 @@ whestbench 0.16.1 on CPython 3.10.21.
 | Maximum FLOP budget use, all 100 | 16.2005% |
 | Maximum prediction wall time | 96.8227 s |
 | Maximum residual time | 0.375447 s |
-| Maximum setup time, five executions | 2.76851 s |
+| Maximum setup time, six executions | 2.76851 s |
 
 Both parent effects transferred as they had officially, not as they had on the development panel: against submission 337563
 (identical `bank.py`, hence the identical final-layer MSE 1.2106e-8) the pointwise combine saves 0.931% through cost

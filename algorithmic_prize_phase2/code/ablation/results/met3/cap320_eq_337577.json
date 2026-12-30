@@ -2021,7 +2021,7 @@
    "run_finished_at_utc": "2026-10-30T10:35:05.366372+00:00",
    "run_duration_s": 146.1021749973297,
    "host": {
-    "hostname": "Omars-MacBook-Pro.fritz.box",
+    "hostname": "local-machine",
     "os": "Darwin",
     "os_release": "24.6.0",
     "platform": "macOS-15.7.3-arm64-arm-64bit",
