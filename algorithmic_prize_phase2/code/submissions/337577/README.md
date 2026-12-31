@@ -52,7 +52,7 @@ Source controls, SDK/API and eight smoke cases passed. The isolated cold case pa
 startup plus setup 4.86225 s, prediction 59.0181 s, residual 0.391348 s.
 The continuous sequence completed two calls with residuals 0.387504 s and 0.395171 s; the third was interrupted
 by a host guard after lightweight metadata SSH activity. **The local continuous lifecycle qualification remained incomplete.**
-The user approved this exact artifact with these limitations. No complete lifecycle pass is asserted.
+The team approved this exact artifact with these limitations. No complete lifecycle pass is asserted.
 
 ## Files and provenance
 

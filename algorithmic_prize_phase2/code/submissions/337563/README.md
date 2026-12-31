@@ -21,7 +21,7 @@ The matched submission 337479 score was 1.8648954074e-9, a 1.214% development ga
 
 The independent 24-network confirmation **failed its registered superiority gate**: estimated adjusted score
 2.0542979085e-9 versus 2.0547264984e-9, only 0.0209% lower, with the one-sided 95% upper difference positive.
-The user subsequently approved this exact uncertain artifact for submission. The historical confirmation failure
+The team subsequently approved this exact uncertain artifact for submission. The historical confirmation failure
 is preserved in the team's private research archive; the later official result does not rewrite it.
 
 Local SDK/API, eight smoke cases, cold and continuous lifecycle checks passed. The saved official audit reports

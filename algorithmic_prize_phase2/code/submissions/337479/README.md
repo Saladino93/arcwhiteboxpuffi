@@ -10,8 +10,8 @@ public FLOP budget use. All 100 networks completed with zero failures. At upload
 
 The leaderboard leader when grading finished, submission 337381 (1.3453767043e-9), remains 28.6 % lower.
 
-The statistical source is candidate F0 from the separate submission 337479 campaign on branch `claude/gifted-einstein-44qo48`
-(`research/submission 337479/candidate_F0`, commit `00e5e306`), which was never submitted. That branch is not merged into main. This
+The statistical source is candidate F0, from a separate development campaign in the team's private research repository
+(internal name `ex_34`; folder `research/ex_34/candidate_F0`, commit `00e5e306`). F0 itself was never submitted. This
 directory is the graded descendant of F0.
 
 ## What it is
@@ -77,7 +77,7 @@ All prediction-time numerical work uses public FlopScope 0.12.3 operations, one 
 
 Graded 2026-10-21 06:07–06:39 UTC.
 
-| Official measurement | 337479 (submission 337479) | 337428 |
+| Official measurement | 337479 | 337428 |
 | --- | ---: | ---: |
 | Public-50 mean per-network adjusted score | **1.8840699578e-9** | 1.9829771968e-9 |
 | Public-50 mean final-layer MSE | 1.1741755888e-8 | 1.1554468262e-8 |
@@ -123,7 +123,7 @@ No training, sweep or tuning was done. Each run below compares submission 337479
   upper bound on the paired difference was −6.81e-11. These are finite-sample reference estimates, not official scores.
 - **Transfer.** The gain grew from −2.77 % on the exposed panel to −4.64 % on the fresh panel and −4.99 % officially.
 
-The exact frozen archive was uploaded once, under the user's standing submission authorization.
+The exact frozen archive was uploaded once, with the team's approval.
 
 ## Files
 

@@ -57,7 +57,7 @@ The whestbench 0.16.2 API validation and eight shape/budget smoke cases passed. 
 through the Linux official FlopScope client (CPython 3.10.21, idle host) passed every cap: residual proxy
 **0.381544 s** (submission 337577 measured 0.391348 s on the identical setup and then graded at 0.380376 s), prediction
 57.816 s, setup 4.783 s, 57,620 requests (submission 337577: 57,812). **The continuous lifecycle sequence was not run.**
-The user approved this exact artifact with these limitations under the submission deadline.
+The team approved this exact artifact with these limitations under the submission deadline.
 
 ## Files and provenance
 

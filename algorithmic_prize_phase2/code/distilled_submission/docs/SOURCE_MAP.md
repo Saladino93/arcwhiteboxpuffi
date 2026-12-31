@@ -1,13 +1,13 @@
 # SOURCE_MAP: submission 337631 plain estimator (`source/estimator_plain/`)
 
 This map covers the non-FMM rewrite `source/estimator_plain/` (5,412 lines). It is the source for the 500-800 line
-numpy+BLAS distillation of submission 337479 (submission 337479). Paths below are relative to `source/estimator_plain/`. Line
+numpy+BLAS distillation of submission 337479. Paths below are relative to `source/estimator_plain/`. Line
 ranges are whole functions, from an AST scan of the copied files. Constants are listed with their values at
 width 1024 and depth 16.
 
 ## 0. Provenance, and how the plain version relates to submission 337479
 
-- The graded submission 337479 package is `source/submission 337479/{estimator,bank,fmm,pk4}.py` (3,813 lines, FMM).
+- The graded submission 337479 package is `../../submissions/337479/{estimator,bank,fmm,pk4}.py` (3,813 lines, FMM).
 - submission 337631 is submission 337479 with two changes. In `bank.py:649` the elder-basis SVD cap goes from `5 * n // 16` (320) to
   `n // 4` (256). In `fmm.py` a ten-line final-combine shortcut is deleted, which is FMM arithmetic only. Checked
   with `diff`. `estimator.py` and `pk4.py` are byte-identical between submission 337479 and submission 337631.
@@ -31,7 +31,7 @@ width 1024 and depth 16.
 
 ### submission 337479 flag names and their plain equivalents
 
-| submission 337479 (`source/submission 337479`) | plain | value |
+| submission 337479 (`../../submissions/337479`) | plain | value |
 | --- | --- | --- |
 | `SWITCH_AGE`, `EARLY`, `AGE_SWITCH_MAX_BIRTH` | `ELDER_SWITCH_AGES`, `EARLY_BIRTH_COUNT`, `LAST_ELDER_BIRTH` (bank.py:307,333) | (6, 7), 4, 7 |
 | `REPAIR_RANK` (KSVD repair) | `REPAIR_RANK` (bank.py:307) + conservation column: `Bank.rank = 3` | 2 (+1) |

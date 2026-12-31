@@ -1,6 +1,6 @@
 # estimator.py: submission 337479 as one dense numpy program
 
-`estimator.py` reproduces the statistics of submission 337479 (ARC white-box challenge, submission 337479) in one numpy file with plain
+`estimator.py` reproduces the statistics of submission 337479 (ARC white-box challenge) in one numpy file with plain
 `@` products, every FLOP economy removed. This README holds the explanation the code refers to; `RESULTS.md` the
 measurements; `docs/DISCREPANCIES.md` the places where the plain source, SPEC.md and this program disagree.
 
